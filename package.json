@@ -1,0 +1,10 @@
+{
+  "name": "recta-maestra",
+  "version": "1.0.0",
+  "description": "Juego web en TypeScript sobre funciones lineales",
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": { "typescript": "^5.6.0" }
+}
